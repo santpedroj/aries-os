@@ -13,7 +13,7 @@ rm -f /usr/share/applications/system-update.desktop
 
 # remove apps
 dnf remove -y \
-  ptyxis \
+  konsole \
   lutris \
   waydroid \
   waydroid-nvidia \
